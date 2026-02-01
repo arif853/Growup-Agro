@@ -1,0 +1,29 @@
+[03-Oct-2025 17:04:02 Asia/Dhaka] PHP Fatal error:  Cannot use Carbon\Carbon as Carbon because the name is already in use in /home/growupagro/public_html/app/Http/Controllers/Api/AuthController.php on line 24
+[06-Oct-2025 10:18:40 UTC] PHP Warning:  require(/home/growupagro/public_html/app/Helpers/FileHelper.php): Failed to open stream: No such file or directory in /home/growupagro/public_html/vendor/composer/autoload_real.php on line 41
+[06-Oct-2025 10:18:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/growupagro/public_html/vendor/composer/../../app/Helpers/FileHelper.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/growupagro/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/growupagro/public_html/vendor/composer/autoload_real.php(45): {closure:ComposerAutoloaderInitcc06fa20b2fe745e0c966246496a006f::getLoader():37}()
+#1 /home/growupagro/public_html/vendor/autoload.php(22): ComposerAutoloaderInitcc06fa20b2fe745e0c966246496a006f::getLoader()
+#2 /home/growupagro/public_html/public/index.php(34): require('/home/growupagr...')
+#3 {main}
+  thrown in /home/growupagro/public_html/vendor/composer/autoload_real.php on line 41
+[06-Oct-2025 10:18:46 UTC] PHP Warning:  require(/home/growupagro/public_html/app/Helpers/FileHelper.php): Failed to open stream: No such file or directory in /home/growupagro/public_html/vendor/composer/autoload_real.php on line 41
+[06-Oct-2025 10:18:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/growupagro/public_html/vendor/composer/../../app/Helpers/FileHelper.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/growupagro/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/growupagro/public_html/vendor/composer/autoload_real.php(45): {closure:ComposerAutoloaderInitcc06fa20b2fe745e0c966246496a006f::getLoader():37}()
+#1 /home/growupagro/public_html/vendor/autoload.php(22): ComposerAutoloaderInitcc06fa20b2fe745e0c966246496a006f::getLoader()
+#2 /home/growupagro/public_html/public/index.php(34): require('/home/growupagr...')
+#3 {main}
+  thrown in /home/growupagro/public_html/vendor/composer/autoload_real.php on line 41
+[06-Oct-2025 10:18:49 UTC] PHP Warning:  require(/home/growupagro/public_html/vendor/composer/../../app/Helpers/FileHelper.php): Failed to open stream: No such file or directory in /home/growupagro/public_html/vendor/composer/autoload_real.php on line 41
+[06-Oct-2025 10:18:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/growupagro/public_html/vendor/composer/../../app/Helpers/FileHelper.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/growupagro/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/growupagro/public_html/vendor/composer/autoload_real.php(45): {closure:ComposerAutoloaderInitcc06fa20b2fe745e0c966246496a006f::getLoader():37}()
+#1 /home/growupagro/public_html/vendor/autoload.php(22): ComposerAutoloaderInitcc06fa20b2fe745e0c966246496a006f::getLoader()
+#2 /home/growupagro/public_html/public/index.php(34): require('/home/growupagr...')
+#3 {main}
+  thrown in /home/growupagro/public_html/vendor/composer/autoload_real.php on line 41
+[07-Oct-2025 17:20:37 Asia/Dhaka] PHP Fatal error:  Trait "Carbon\Carbon\Carbon" not found in /home/growupagro/public_html/app/Http/Controllers/Api/ApiInvestorController.php on line 22
+[07-Oct-2025 17:20:43 Asia/Dhaka] PHP Fatal error:  Trait "Carbon\Carbon\Carbon" not found in /home/growupagro/public_html/app/Http/Controllers/Api/ApiInvestorController.php on line 22
+[07-Oct-2025 17:20:52 Asia/Dhaka] PHP Fatal error:  Trait "Carbon\Carbon\Carbon" not found in /home/growupagro/public_html/app/Http/Controllers/Api/ApiInvestorController.php on line 22
+[07-Oct-2025 17:21:04 Asia/Dhaka] PHP Fatal error:  Trait "Carbon\Carbon\Carbon" not found in /home/growupagro/public_html/app/Http/Controllers/Api/ApiInvestorController.php on line 22

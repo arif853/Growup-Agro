@@ -1,0 +1,62 @@
+/* 2. Tablet Styles  tablet */
+/* Applies when screen width is 992px or less. */
+@media (max-width: 991.98px) {
+
+}
+
+/* 3. Mobile Phone Styles 📱 */
+/* Applies when screen width is 768px or less. */
+@media (max-width: 767.98px) {
+    .responsive-table {
+        border: 0;
+    }
+
+    .responsive-table thead {
+        /* Hide the desktop headers on mobile */
+        display: none;
+    }
+
+    .responsive-table tr {
+        /* Make each row a card */
+        display: block;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .responsive-table td {
+        /* Make each cell a full-width block with a label */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+        border-bottom: 1px solid #eee;
+        text-align: right;
+    }
+
+    .responsive-table td:last-child {
+        /* Remove border from the last cell in the card */
+        border-bottom: 0;
+    }
+
+    /* Use the data-label attribute as a pseudo-element label */
+    .responsive-table td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        text-align: left;
+        margin-right: 15px;
+        color: #333;
+    }
+    .responsive-table .btn.btn-md {
+        padding: 4px 10px !important;
+        font-size: 18px !important;
+    }
+    .profile-main-header{
+        height: 245px !important;
+    }
+    .balance-card{
+        bottom: 65px;
+        right: -20px !important;
+    }
+}

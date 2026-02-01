@@ -1,0 +1,1001 @@
+/* =================================================
+   ACTION & VIEW-SWITCHER BUTTONS (FINAL)
+   ================================================= */
+.list-view-switch {
+  display: inline-flex;
+  align-items: center;
+  background-color: rgba(247, 137, 30, 0.1) !important;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out;
+  font-size: 18px;
+  border: 1px solid rgba(247, 137, 30, 0.4) !important;
+  color: #f7891e !important;
+}
+
+.list-view-switch:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(247, 137, 30, 0.15);
+    color: #ffffff!important;
+    background-color: rgba(247, 137, 30, 0.5)!important;
+}
+
+.list-view-switch.active {
+    background-color: #f7891e!important;
+    color: #ffffff!important;
+    box-shadow: 0 4px 10px rgba(247, 137, 30, 0.3);
+}
+
+
+
+
+/* =================================================
+   TOP COUNTER CSS
+   ================================================= */
+.custom-counter-inner {
+    position: relative;
+    z-index: 1;
+    padding: 15px;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 10px;
+    background: rgba(12, 175, 96, 0.1);
+}
+.bottom-svg {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    opacity: 0.75;
+    z-index: -1;
+}
+.custom-counter-inner .bottom-svg {
+    bottom: -22px;
+    /*height: 75px;*/
+    width: 75px;
+}
+.custom-counter-icon {
+height: 42px;
+  width: 42px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  padding: 5px;
+  background-color: #fff;
+  border-radius: 6px;
+  line-height: 0;
+  align-items: center;
+}
+
+.counter-bg-1{
+    background: rgba(75, 137, 220, 0.1)!important;
+}
+.counter-bg-2{
+    background: rgba(140, 192, 82, 0.15)!important;
+}
+.counter-bg-3{
+    background: rgba(59, 174, 218, 0.15)!important;
+}
+.counter-bg-4{
+    background: rgba(12, 175, 96, 0.1)!important;
+}
+
+/* =================================================
+   TABLE ACTION BUTTONS (FINAL STYLE WITH WHITE ICON ON HOVER)
+   ================================================= */
+
+
+.action-btn-view {
+    background-color: rgba(23, 162, 184, 0.1);
+    color: #17a2b8;
+}
+.action-btn-view:hover {
+    background-color: rgba(23, 162, 184, 0.75);
+}
+
+.action-btn-edit {
+    background-color: rgba(21, 114, 239, 0.1);
+    color: #1572e8;
+}
+.action-btn-edit:hover {
+    background-color: rgba(21, 114, 239, 0.75);
+}
+
+.action-btn-delete {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+}
+.action-btn-delete:hover {
+    background-color: rgba(220, 53, 69, 0.75);
+}
+
+
+.link-xxs{
+  font-size: 11.5px;
+  font-weight: 400;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+  transition: all 0.2s ease-in-out;
+}
+.link-xxs:hover{
+    color: #000;
+}
+.link-xs{
+  font-size: 12px;
+  font-weight: 400;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+  transition: all 0.2s ease-in-out;
+}
+.link-xs:hover{
+    color: #000;
+    transform: translateY(-1px);
+}
+
+.link-sm{
+  font-size: 12.5px;
+  font-weight: 400;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+  transition: all 0.2s ease-in-out;
+}
+.link-sm:hover{
+    color: #000;
+    transform: translateY(-1px);
+}
+
+.link-md{
+  font-size: 13px;
+  font-weight: 400;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+  transition: all 0.2s ease-in-out;
+}
+.link-md:hover{
+    color: #000;
+    transform: translateY(-1px);
+}
+
+.link-lg{
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+  transition: all 0.2s ease-in-out;
+}
+.link-lg:hover{
+    color: #000;
+    transform: translateY(-1px);
+}
+
+
+
+
+
+
+
+.title-xxs {
+  font-size: 12px;
+  font-weight: 500;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+}
+.title-xs {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+}
+.title-sm {
+  font-size: 13px;
+  font-weight: 500;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+}
+.title-md {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+}
+.title-lg {
+  font-size: 14px;
+  font-weight: 500;
+  color: #640D5F;
+  line-height: 15px;
+  margin: 0;
+}
+
+.sub-title-xxs {
+  font-size: 12px;
+  font-weight: 400;
+  color: #414042;
+  line-height: 15px;
+  margin: 0;
+}
+.sub-title-xs {
+  font-size: 12.5px;
+  font-weight: 400;
+  color: #414042;
+  line-height: 15px;
+  margin: 0;
+}
+.sub-title-sm {
+  font-size: 13px;
+  font-weight: 400;
+  color: #414042;
+  line-height: 15px;
+  margin: 0;
+}
+.sub-title-md {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #414042;
+  line-height: 15px;
+  margin: 0;
+}
+.sub-title-lg {
+  font-size: 14px;
+  font-weight: 400;
+  color: #414042;
+  line-height: 15px;
+  margin: 0;
+}
+
+/*CUSTOM Text Color*/
+.text-primary-1 {
+    color: #5E9BEB!important;
+}
+.text-primary-2 {
+    color: #4B89DC!important;
+}
+.text-success-1 {
+    color: #9FD369!important;
+}
+.text-success-2 {
+    color: #8CC052!important;
+}
+.text-base-1 {
+    color: #02b729!important;
+}
+.text-base-2 {
+    color: #288429!important;
+}
+.text-black-1 {
+    color: #524C42!important;
+}
+.text-black-2 {
+    color: #525252!important;
+}
+.text-warning-1 {
+    color: #FB6E52!important;
+}
+.text-warning-2 {
+    color: #E9593C!important;
+}
+.text-info-1 {
+    color: #4FC0E8!important;
+}
+.text-info-2 {
+    color: #3BAEDA!important;
+}
+.text-danger-1 {
+    #EB5463!important;
+}
+.text-danger-2 {
+    color: #D94553!important;
+}
+/*CUSTOM Text Color*/
+
+
+
+
+.badge-1{
+display: flex;
+  height: 19px;
+  line-height: 34px;
+  text-align: center;
+  transition: all 0.2s ease-in-out;
+  font-size: 10px;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFE0B5;
+  margin: auto;
+  border-radius: 50px 25px 50px 25px;
+  color: #686D76;
+  border: 1px dashed #686D76!important;
+}
+.badge-1:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.badge-2{
+display: flex;
+  height: 19px;
+  line-height: 34px;
+  text-align: center;
+  transition: all 0.2s ease-in-out;
+  font-size: 10px;
+  align-items: center;
+  justify-content: center;
+  background-color: #E9F5BE;
+  margin: auto;
+  border-radius: 50px 25px 50px 25px;
+  color: #686D76;
+  border: 1px dashed #686D76!important;
+}
+.badge-2:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.badge-3{
+display: flex;
+  height: 19px;
+  line-height: 34px;
+  text-align: center;
+  transition: all 0.2s ease-in-out;
+  font-size: 10px;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFDCDC;
+  margin: auto;
+  border-radius: 50px 25px 50px 25px;
+  color: #686D76;
+  border: 1px dashed #686D76!important;
+}
+.badge-3:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+
+
+
+/*=========================================*/
+/*    Action Buttons*/
+/*=========================================*/
+
+.action-btn {
+display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 15px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0,0,0,0.15);
+    color: #ffffff;
+}
+
+/* Primary Action Button */
+.action-btn-primary {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(94, 155, 235, 0.1);
+  color: rgba(94, 155, 235, 0.8);
+}
+.action-btn-primary:hover {
+    background-color: rgba(94, 155, 235, 0.75);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+/* Info Action Button */
+.action-btn-info {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(27, 132, 255, 0.1); /* RGB for #1B84FF */
+  color: rgba(27, 132, 255, 0.8);
+}
+.action-btn-info:hover {
+    background-color: rgba(27, 132, 255, 0.75);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+/* Success Action Button */
+.action-btn-success {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(23, 162, 184, 0.1); /* RGB for #17a2b8 */
+  color: rgba(23, 162, 184, 0.8);
+}
+.action-btn-success:hover {
+    background-color: rgba(23, 162, 184, 0.8);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+/* Danger Action Button */
+.action-btn-danger {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 15px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(231, 13, 13, 0.1); /* RGB for #E70D0D */
+  color: rgba(231, 13, 13, 0.6);
+}
+.action-btn-danger:hover {
+    background-color: rgba(231, 13, 13, 0.75);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+/* Warning Action Button */
+.action-btn-warning {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 193, 7, 0.1); /* RGB for #FFC107 */
+  color: rgba(255, 193, 7, 0.8);
+}
+.action-btn-warning:hover {
+    background-color: rgba(255, 193, 7, 0.75);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+/* Secondary Action Button */
+.action-btn-secondary {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(59, 112, 128, 0.1); /* RGB for #3B7080 */
+  color: rgba(59, 112, 128, 0.8);
+}
+.action-btn-secondary:hover {
+    background-color: rgba(59, 112, 128, 0.75);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+/* Dark Action Button */
+.action-btn-dark {
+  display: inline-flex;
+  width: 22px;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 3px;
+  transition: all 0.2s ease-in-out;
+  font-size: 16px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(33, 37, 41, 0.1); /* RGB for #212529 */
+  color: rgba(33, 37, 41, 0.8);
+}
+.action-btn-dark:hover {
+    background-color: rgba(33, 37, 41, 0.75);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+
+
+
+.create-btn-success{
+display: inline-flex;
+  height: 30px;
+  text-align: center;
+  border-radius: 10px 5px 10px 5px;
+  transition: all 0.2s ease-in-out;
+  font-size: 13px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #3481019c !important;
+  padding: 5px 15px;
+}
+.create-btn-success:hover {
+    background-color: #348101 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+.create-btn-success.active{
+    color: #fff;
+}
+.create-btn-info{
+display: inline-flex;
+  height: 30px;
+  text-align: center;
+  border-radius: 10px 5px 10px 5px;
+  transition: all 0.2s ease-in-out;
+  font-size: 13px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(27, 132, 255, 0.75)!important;
+  padding: 5px 15px;
+}
+.create-btn-info:hover {
+    background-color: rgb(27, 132, 255)!important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+.create-btn-info.active{
+    color: #fff;
+}
+
+.create-btn-danger{
+display: inline-flex;
+  height: 30px;
+  text-align: center;
+  border-radius: 10px 5px 10px 5px;
+  transition: all 0.2s ease-in-out;
+  font-size: 13px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: #f712129c !important;
+  padding: 5px 15px;
+}
+.create-btn-danger:hover {
+    background-color: #f712129c !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+.create-btn-danger.active{
+    color: #fff;
+}
+
+.select-btn-info{
+display: inline-flex;
+  height: 30px;
+  text-align: center;
+  border-radius: 50px 25px 50px 25px;
+  transition: all 0.2s ease-in-out;
+  font-size: 13px;
+  border: 1px dashed #686D76 !important;
+  align-items: center;
+  justify-content: center;
+  color: rgb(141, 192, 82);
+  background: rgba(140, 192, 82, 0.15)!important;
+  padding: 5px 15px;
+}
+.select-btn-info:hover {
+    background-color: rgb(141, 192, 82)!important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+.select-btn-info i {
+    margin-right: 3px;
+}
+.select-btn-info.active{
+    color: #fff;
+    background-color: rgb(141, 192, 82)!important;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+}
+.select-btn-success{
+display: inline-flex;
+  height: 30px;
+  text-align: center;
+  border-radius: 50px 25px 50px 25px;
+  transition: all 0.2s ease-in-out;
+  font-size: 13px;
+  border: 1px dashed #686D76 !important;
+  align-items: center;
+  justify-content: center;
+  color: rgba(23, 162, 184, 0.8);
+  background: rgba(23, 162, 184, 0.25);
+  padding: 5px 15px;
+}
+.select-btn-success:hover {
+    background-color: rgb(23, 162, 184);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+.select-btn-success i {
+    margin-right: 3px;
+}
+.select-btn-success.active{
+    color: #fff;
+    background-color: rgba(23, 162, 184, 0.75);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+}
+
+/*PAYMENT Badge CSS*/
+.payment-badge-complete{
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(27, 132, 255, 0.1);
+    border-radius: 5px;
+    padding: 5px 15px;
+    color: rgba(27, 132, 255, 0.8);
+}
+.payment-badge-partial{
+font-size: 10px;
+  font-weight: 400;
+  background-color: rgba(27, 132, 255, 0.1);
+  border-radius: 30px 10px 30px 10px;
+  padding: 3px 10px;
+  color: rgba(27, 132, 255, 0.8);
+  display: inline-flex;
+  align-items: center;
+  min-width: 85px;
+  justify-content: center;
+    border:1px dashed #686D76 !important;
+}
+.payment-badge-partial i{
+color: rgba(27, 132, 255, 1);
+  font-size: 12px;
+  position: relative;
+  top: 0px;
+  margin-right: 1px;
+}
+.payment-badge-overdue{
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(27, 132, 255, 0.1);
+    border-radius: 5px;
+    padding: 5px 15px;
+    color: rgba(27, 132, 255, 0.8);
+}
+
+/*PAYMENT Badge CSS*/
+
+
+
+
+
+.export-btn-info {
+    height: 30px;
+    width: auto;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    justify-content: center;
+    -webkit-justify-content: center;
+    -ms-flex-pack: center;
+    transition: all 0.2s ease-in-out;
+    border: 1px solid #E6EAED;
+    background-color: rgba(27, 132, 255, 0.1);
+    border-radius: 5px;
+    padding: 5px 15px;
+    color: rgba(27, 132, 255, 0.8);
+}
+
+.export-btn-info img {
+    width: 15px;
+}
+.export-btn-info:hover {
+    background-color: rgba(27, 132, 255, 0.75);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
+
+
+
+/*INPUT Field CSS*/
+.custom-status-input {
+  font-size: 11.5px !important;
+  padding: 2px 10px !important;
+  height: inherit !important;
+  color: #414042 !important;
+  border-radius: 50px !important;
+  border: 1px solid #B7E0FF !important;
+  text-align: center;
+  --bs-form-select-bg-img: none!important;
+}
+.custom-input-s {
+  font-size: 13px !important;
+  padding: 5px 13px !important;
+  height: inherit !important;
+  color: #414042 !important;
+  border-radius: 5px !important;
+  border: 1px solid #B7E0FF !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.qbit-card-title-sm{
+  font-size: 15px;
+  font-weight: 600;
+  color: #640D5F;
+  margin: 0;
+  line-height: 20px;
+}
+.qbit-card-title-md{
+  font-size: 16px;
+  font-weight: 600;
+  color: #640D5F;
+  margin: 0;
+  line-height: 20px;
+}
+.qbit-card-title-lg{
+  font-size: 17px;
+  font-weight: 600;
+  color: #640D5F;
+  margin: 0;
+  line-height: 20px;
+}
+
+
+
+
+
+
+.line-devider {
+    margin-top: 10px!important;
+    margin-bottom: 10px!important;
+    border: 0!important;
+    border-top: 1px solid rgba(27, 132, 255, 0.25)!important;
+    box-sizing: content-box!important;
+    height: 0!important;
+    width: 100%!important;
+}
+/* =================================================
+   Payment Status Badge Styles
+   ================================================= */
+
+/* Partial / Primary Status */
+.qbit-badge-primary {
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(94, 155, 235, 0.25)!important;
+    border-radius: 30px 10px 30px 10px;
+    padding: 3px 10px;
+    color: rgba(94, 155, 235, 1)!important;
+    display: inline-flex;
+    align-items: center;
+    min-width: 85px;
+    justify-content: center;
+    border: 1px dashed #686D76 !important;
+}
+.qbit-badge-primary i {
+    color: #5E9BEB;
+    font-size: 12px;
+    position: relative;
+    top: 0px;
+    margin-right: 3px;
+}
+
+/* Paid / Success Status */
+.qbit-badge-success {
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(159, 211, 105, 0.15)!important;
+    border-radius: 30px 10px 30px 10px;
+    padding: 3px 10px;
+    color: #347433!important;
+    display: inline-flex;
+    align-items: center;
+    min-width: 85px;
+    justify-content: center;
+    border: 1px dashed #686D76 !important;
+}
+.qbit-badge-success i {
+    color: #347433;
+    font-size: 12px;
+    position: relative;
+    top: 0px;
+    margin-right: 3px;
+}
+
+/* Pending / Warning Status */
+.qbit-badge-warning {
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(251, 110, 82, 0.25)!important;
+    border-radius: 30px 10px 30px 10px;
+    padding: 3px 10px;
+    color: rgba(251, 110, 82, 1)!important;
+    display: inline-flex;
+    align-items: center;
+    min-width: 85px;
+    justify-content: center;
+    border: 1px dashed #686D76 !important;
+}
+.qbit-badge-warning i {
+    color: #FB6E52;
+    font-size: 12px;
+    position: relative;
+    top: 0px;
+    margin-right: 3px;
+}
+
+/* Overdue / Danger Status */
+.qbit-badge-danger {
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(235, 84, 99, 0.15)!important;
+    border-radius: 30px 10px 30px 10px;
+    padding: 3px 10px;
+    color: rgb(235, 84, 99)!important;
+    display: inline-flex;
+    align-items: center;
+    min-width: 85px;
+    justify-content: center;
+    border: 1px dashed #686D76 !important;
+}
+.qbit-badge-danger i {
+    color: rgb(235, 84, 99)!important;
+    font-size: 12px;
+    position: relative;
+    top: -1px;
+    margin-right: 3px;
+}
+
+/* Info Status */
+.qbit-badge-info {
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(79, 192, 232, 0.25)!important;
+    border-radius: 30px 10px 30px 10px;
+    padding: 3px 10px;
+    color: rgba(79, 192, 232, 1)!important;
+    display: inline-flex;
+    align-items: center;
+    min-width: 85px;
+    justify-content: center;
+    border: 1px dashed #686D76 !important;
+}
+.qbit-badge-info i {
+    color: #4FC0E8;
+    font-size: 12px;
+    position: relative;
+    top: 0px;
+    margin-right: 3px;
+}
+
+/* Purple / Custom Status */
+.qbit-badge-purple {
+    font-size: 10px;
+    font-weight: 400;
+    background-color: rgba(172, 146, 237, 0.25)!important;
+    border-radius: 30px 10px 30px 10px;
+    padding: 3px 10px;
+    color: rgba(172, 146, 237, 1)!important;
+    display: inline-flex;
+    align-items: center;
+    min-width: 85px;
+    justify-content: center;
+    border: 1px dashed #686D76 !important;
+}
+.qbit-badge-purple i {
+    color: #AC92ED;
+    font-size: 12px;
+    position: relative;
+    top: 0px;
+    margin-right: 3px;
+}
+
+
+
+/*PAYMENT Button CSS*/
+.payment-btn-info {
+display: inline-flex;
+  height: 22px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 5px;
+  transition: all 0.2s ease-in-out;
+  font-size: 10px;
+  border: none;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(27, 132, 255, 0.75);
+  color: #fff;
+  padding: 0 12px;
+}
+.payment-btn-info:hover {
+    background-color: rgb(27, 132, 255);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.15);
+    color: #fff;
+}
